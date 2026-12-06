@@ -33,22 +33,6 @@ A lightweight desktop overlay for the Okey card mini-game in Metin2 that reads t
 
 ---
 
-## Project Structure
-
-```text
-M2 OkeyHelper/
-├── OkeyHelper.exe         # Ready-to-run Windows executable
-├── cards/                 # Card template PNGs for recognition, detected strip & card pool
-├── QuickInstructions.jpeg # Annotated visual guide screenshot
-├── README.md              # Documentation, instructions, disclaimer & scan notes
-├── okey.ico               # Application / window icon
-├── overlay.py             # Overlay UI, slot boxes, click-through, pool & solver logic
-├── vision.py              # Screen capture & OpenCV template matching
-├── engine.py              # Game state & move suggestion engine
-└── OkeyHelper.spec        # PyInstaller build specification file
-
----
-
 ## How to Use & Adjust Slot Boxes in .exe Mode
 Because every game window position, scaling factor, or resolution can differ slightly, aligning the 5 slot boxes takes just a few quick steps before you start playing:
 
@@ -85,3 +69,19 @@ Windows SmartScreen Warning: Because the .exe is unsigned, Windows Defender Smar
 ##Support
 If this little hobby project helped you out or saved you from counting cards in your head, feel free to buy me a coffee:
 https://buymeacoffee.com/schafn
+
+---
+
+## Project Structure
+
+```text
+M2 OkeyHelper/
+├── OkeyHelper.exe         # Ready-to-run Windows executable
+├── cards/                 # Card template PNGs for recognition, detected strip & card pool
+├── QuickInstructions.jpeg # Annotated visual guide screenshot
+├── README.md              # Documentation, instructions, disclaimer & scan notes
+├── okey.ico               # Application / window icon
+├── overlay.py             # Overlay UI, slot boxes, click-through, pool & solver logic
+├── vision.py              # Screen capture & OpenCV template matching
+├── engine.py              # Game state & move suggestion engine
+└── OkeyHelper.spec        # PyInstaller build specification file
