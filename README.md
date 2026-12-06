@@ -33,40 +33,49 @@ A lightweight desktop overlay for the Okey card mini-game in Metin2 that reads t
 
 ---
 
-## How to Use & Adjust Slot Boxes in .exe Mode
+## How to Use & Adjust Slot Boxes in `.exe` Mode
+
 Because every game window position, scaling factor, or resolution can differ slightly, aligning the 5 slot boxes takes just a few quick steps before you start playing:
 
-Launch OkeyHelper.exe.
-Make sure Play Mode is set to OFF so the slot boxes and drag handle can receive mouse input.
-Move All 5 Slot Boxes Together:
-Grab the :: Drag Slots :: handle positioned above slot 1 and drag it with the left mouse button.
-All 5 slot boxes (1–5) move together as a group. Place them over your 5 hand cards so each box covers the card face cleanly without cutting off too much background or neighboring cards.
+1. **Start the `.exe` in Setup State (`Play Mode: OFF`):**
+   * Launch `OkeyHelper.exe`.
+   * Make sure **Play Mode** is set to **OFF** so the slot boxes and drag handle can receive mouse input.
 
-Fine-Tune Size (43x58 Default):
-Use - and + next to Size to adjust width and height in 1px steps.
-If a card is misread or flickers between similar numbers, nudge Size slightly up or down and watch the Detected (S1–S5) strip and confidence values until each card reads reliably.
+2. **Move All 5 Slot Boxes Together:**
+   * Grab the **`:: Drag Slots ::`** handle positioned above slot `1` and drag it with the left mouse button.
+   * All 5 slot boxes (`1`–`5`) move together as a group. Place them over your 5 hand cards so each box covers the card face cleanly without cutting off too much background or neighboring cards.
 
-Fine-Tune Spacing (58px Default):
-Use - and + next to Spacing to adjust the horizontal distance between the 5 slot boxes in 1px steps.
-Align slot 1 first, then adjust Spacing until slots 2 through 5 line up centered on the remaining hand cards.
+3. **Fine-Tune `Size` (`43x58` Default):**
+   * Use **`-`** and **`+`** next to **Size** to adjust width and height in `1px` steps.
+   * If a card is misread or flickers between similar numbers, nudge **Size** slightly up or down and watch the **Detected (`S1`–`S5`)** strip and confidence values until each card reads reliably.
 
-Switch to Play Mode: ON for Normal Gameplay:
-Once all 5 boxes sit right over your hand cards, click Play Mode: OFF so it switches to Play Mode: ON.
-The :: Drag Slots :: handle hides and the slot boxes become click-through, allowing you to click, pick, and discard cards in the game normally while the overlay reads the screen.
-(Tip: If you need to reposition or resize the boxes again later, switch Play Mode back to OFF.)
+4. **Fine-Tune `Spacing` (`58px` Default):**
+   * Use **`-`** and **`+`** next to **Spacing** to adjust the horizontal distance between the 5 slot boxes in `1px` steps.
+   * Align slot `1` first, then adjust **Spacing** until slots `2` through `5` line up centered on the remaining hand cards.
 
-Using Mode: Helper vs. Mode: Self, Pool & Reset:
-Mode: Helper: Shows quick heuristic suggestions first, then updates with deep search results, highlighting combine slots in green and drop/discard slots in orange.
-Mode: Self: Hides move suggestions and action highlights so you can play by feel while still tracking used vs. remaining cards in the Card Pool.
-Manual Pool Toggle: Click any card thumbnail in the Card Pool to flip it between active (remaining) and dimmed/grayed out (used).
-Reset Round: Clears detected hand state, resets the Card Pool back to all 24 cards available, and resets the status indicator for a new round.
+5. **Switch to `Play Mode: ON` for Normal Gameplay:**
+   * Once all 5 boxes sit right over your hand cards, click **`Play Mode: OFF`** so it switches to **`Play Mode: ON`**.
+   * The `:: Drag Slots ::` handle hides and the slot boxes become **click-through**, allowing you to click, pick, and discard cards in the game normally while the overlay reads the screen.
+   * *(Tip: If you need to reposition or resize the boxes again later, switch **Play Mode** back to **OFF**.)*
 
-##Virus Scan & SmartScreen Info
-Scan Result: The VirusTotal report (https://www.virustotal.com/gui/file/559b09ece61392f32837c51e8fcf4c98181477da6ca33813d73de980e0355862/detection) shows only a single vendor flagging the file (Bkav Pro with W32.Malware.4B75AB1D), while major engines such as Microsoft, Kaspersky, BitDefender, ESET, and Malwarebytes report Undetected.
-Why This Happens: Standalone .exe files built with PyInstaller package a Python runtime/bootloader and use screen-reading and overlay APIs (mss, cv2, ctypes), which commonly causes heuristic false positives on certain scanners.
-Windows SmartScreen Warning: Because the .exe is unsigned, Windows Defender SmartScreen may block or warn against running it the first time. Users can bypass this by clicking More info and then Run anyway.
+6. **Using `Mode: Helper` vs. `Mode: Self`, Pool & Reset:**
+   * **`Mode: Helper`:** Shows quick heuristic suggestions first, then updates with deep search results, highlighting combine slots in green and drop/discard slots in orange.
+   * **`Mode: Self`:** Hides move suggestions and action highlights so you can play by feel while still tracking used vs. remaining cards in the **Card Pool**.
+   * **Manual Pool Toggle:** Click any card thumbnail in the **Card Pool** to flip it between active (remaining) and dimmed/grayed out (used).
+   * **`Reset Round`:** Clears detected hand state, resets the **Card Pool** back to all 24 cards available, and resets the status indicator for a new round.
 
-##Support
+---
+
+## Virus Scan & SmartScreen Info
+
+* **Scan Result:** The VirusTotal report (`https://www.virustotal.com/gui/file/559b09ece61392f32837c51e8fcf4c98181477da6ca33813d73de980e0355862/detection`) shows only a single vendor flagging the file (`Bkav Pro` with `W32.Malware.4B75AB1D`), while major engines such as Microsoft, Kaspersky, BitDefender, ESET, and Malwarebytes report **Undetected**.
+* **Why This Happens:** Standalone `.exe` files built with PyInstaller package a Python runtime/bootloader and use screen-reading and overlay APIs (`mss`, `cv2`, `ctypes`), which commonly causes heuristic false positives on certain scanners.
+* **Windows SmartScreen Warning:** Because the `.exe` is unsigned, Windows Defender SmartScreen may block or warn against running it the first time. Users can bypass this by clicking **More info** and then **Run anyway**.
+
+---
+
+## Support
+
 If this little hobby project helped you out or saved you from counting cards in your head, feel free to buy me a coffee:
 https://buymeacoffee.com/schafn
 
